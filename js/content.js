@@ -59,3 +59,14 @@ window.studySections = [
 <div class="scripture"><strong>FINAL REFLECTION</strong>The question should not merely be, “Am I saved because I once believed?” It should also be, “Am I presently abiding in the Christ in whom I profess to believe?”</div>
 <p>That is a question worth asking—not to undermine assurance, but to encourage genuine discipleship.</p>`}
 ];
+
+
+/* Topic catalog: add future studies here without changing the navigation controller. */
+window.studyTopics = [
+  {
+    id: "salvation-security",
+    title: "Once Saved, Always Saved vs. Faith Plus Works",
+    description: "Biblical salvation, assurance, perseverance, and Christian living.",
+    sections: window.studySections
+  }
+];
