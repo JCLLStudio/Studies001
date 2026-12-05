@@ -60,7 +60,7 @@
     progressBar.style.width = pct + '%';
     progressText.textContent = pct + '% page progress';
     let current = allSections[0] ? allSections[0].id : '';
-    allSections.forEach(section => { if (document.getElementById(section.id).getBoundingClientRect().top < 150) current = section.id; });
+    allSections.forEach(section => { const element = document.getElementById(section.id); if (element && element.getBoundingClientRect().top < 150) current = section.id; });
     navLinks.forEach(link => link.classList.toggle('active', link.hash === '#' + current));
   };
   window.addEventListener('scroll', updateProgress, {passive:true});
