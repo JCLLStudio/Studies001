@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+<title id="title">Saved by Grace — Bible Study App</title>
+<desc id="desc">A gold-framed navy emblem with the Saved by Grace name, a cross at sunrise, and an open Bible.</desc>
+<defs>
+ <linearGradient id="navy" x2="0" y2="1"><stop stop-color="#092b50"/><stop offset="1" stop-color="#03182c"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff0a5"/><stop offset=".42" stop-color="#e7ad27"/><stop offset="1" stop-color="#9b5e09"/></linearGradient>
+ <radialGradient id="sun"><stop stop-color="#fff7c7"/><stop offset=".45" stop-color="#f8c66a"/><stop offset="1" stop-color="#e98a36" stop-opacity="0"/></radialGradient>
+ <linearGradient id="page" x2="0" y2="1"><stop stop-color="#fffef1"/><stop offset="1" stop-color="#d8b77c"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="22"/></filter>
+</defs>
+<rect x="12" y="12" width="1000" height="1000" rx="150" fill="url(#navy)" stroke="url(#gold)" stroke-width="20"/>
+<rect x="34" y="34" width="956" height="956" rx="132" fill="none" stroke="#f9df8c" stroke-opacity=".5" stroke-width="3"/>
+<circle cx="790" cy="440" r="205" fill="url(#sun)" filter="url(#glow)"/>
+<path d="M570 615 Q710 510 850 580 Q930 610 990 560 L990 790 L570 790Z" fill="#122d45"/>
+<path d="M780 290h38v145h112v38H818v155h-38V473H668v-38h112z" fill="#4a2c19" stroke="#e5b45b" stroke-width="7" stroke-linejoin="round"/>
+<text x="512" y="220" text-anchor="middle" fill="#fffdf5" font-family="Georgia,serif" font-size="126" font-style="italic" font-weight="bold">Saved by</text>
+<text x="490" y="390" text-anchor="middle" fill="url(#gold)" stroke="#8b5b16" stroke-width="2" paint-order="stroke" font-family="Georgia,serif" font-size="190" font-style="italic" font-weight="bold">Grace</text>
+<path d="M225 425 Q510 335 770 420" fill="none" stroke="#d92725" stroke-width="18" stroke-linecap="round"/>
+<path d="M90 685 Q300 585 510 690 Q720 585 934 685 L934 830 Q720 730 510 835 Q300 730 90 830Z" fill="#101d2a" stroke="url(#gold)" stroke-width="12" stroke-linejoin="round"/>
+<path d="M105 690 Q305 610 500 700 L500 812 Q305 730 105 812Z" fill="url(#page)" stroke="#b88945" stroke-width="5"/>
+<path d="M919 690 Q715 610 520 700 L520 812 Q715 730 919 812Z" fill="url(#page)" stroke="#b88945" stroke-width="5"/>
+<path d="M510 695v137" stroke="#a87937" stroke-width="8"/>
+<g stroke="#b6a17d" stroke-width="4" opacity=".65"><path d="M150 720l300 0M150 744l300 0M150 768l300 0M570 720l300 0M570 744l300 0M570 768l300 0"/></g>
+<text x="512" y="900" text-anchor="middle" fill="#fff8e6" font-family="Georgia,serif" font-size="38" font-style="italic">Biblical Salvation &amp; Christian Living</text>
+<rect x="290" y="925" width="444" height="60" rx="30" fill="url(#gold)" stroke="#fff0a5" stroke-width="4"/>
+<text x="512" y="968" text-anchor="middle" fill="#09233c" font-family="Georgia,serif" font-size="36" font-weight="bold">BIBLE STUDY APP</text>
+</svg>
