@@ -10,9 +10,10 @@ permissions:
   pages: write
   id-token: write
 
+# Serialize deployments; do not cancel an active deployment on every push.
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
