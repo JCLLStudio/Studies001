@@ -1,5 +1,5 @@
 /* Basic offline cache. Update CACHE_VERSION when you change app files. */
-const CACHE_VERSION = 'saved-by-grace-v2';
+const CACHE_VERSION = 'saved-by-grace-v3';
 const APP_FILES = [
   './', './index.html', './manifest.webmanifest',
   './css/styles.css', './js/content.js', './js/app.js', './assets/icon.svg', './assets/logo.svg'
