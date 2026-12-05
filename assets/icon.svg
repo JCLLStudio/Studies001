@@ -1,1 +1,149 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#173f32"/><path d="M238 90h36v126h92v36h-92v170h-36V252h-92v-36h92z" fill="#e2c58e"/><path d="M92 390q82-55 164 0 82-55 164 0v34q-82-55-164 0-82-55-164 0z" fill="#fff" opacity=".95"/></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+
+<svg xmlns="http://www.w3.org/2000/svg"
+
+     viewBox="0 0 884 640"
+
+     role="img"
+
+     aria-labelledby="title desc">
+
+  <title id="title">Cross, Sunburst, and Open Bible</title>
+
+  <desc id="desc">A blue cross before golden sun rays above an open blue Bible.</desc>
+
+  <defs>
+
+    <linearGradient id="crossBlue" x1="0" y1="0" x2="0" y2="1">
+
+      <stop offset="0%" stop-color="#078bd2"/>
+
+      <stop offset="48%" stop-color="#0753a8"/>
+
+      <stop offset="100%" stop-color="#071d82"/>
+
+    </linearGradient>
+
+    <linearGradient id="bookBlue" x1="0" y1="0" x2="0" y2="1">
+
+      <stop offset="0%" stop-color="#075aa9"/>
+
+      <stop offset="100%" stop-color="#003b86"/>
+
+    </linearGradient>
+
+    <linearGradient id="sunGold" x1="0" y1="0" x2="0" y2="1">
+
+      <stop offset="0%" stop-color="#f6b943"/>
+
+      <stop offset="100%" stop-color="#f4b43d"/>
+
+    </linearGradient>
+
+  </defs>
+
+  <!-- GOLDEN SUN RAYS -->
+
+  <g fill="url(#sunGold)">
+
+    <path d="M429 515 L429 517 L435 522 L436 516 Z"/>
+
+    <path d="M490 379 L491 487 L515 469 Z"/>
+
+    <path d="M400 379 L374 474 L378 478 L399 492 L401 489 Z"/>
+
+    <path d="M533 309 L599 424 L603 425 L635 412 L661 404 L568 309 Z"/>
+
+    <path d="M491 308 L490 310 L494 320 L519 418 L522 424 L522 429 L531 459 L534 459 L552 448 L582 434 L583 431 L511 308 Z"/>
+
+    <path d="M398 308 L378 308 L305 434 L307 437 L323 444 L355 463 L358 463 L385 365 L385 360 L398 317 Z"/>
+
+    <path d="M356 308 L324 308 L228 404 L228 406 L248 412 L284 427 L289 427 L317 377 L323 369 L329 356 L345 331 L356 311 Z"/>
+
+    <path d="M593 272 L593 310 L680 397 L686 398 L703 393 L710 373 L716 347 L716 341 L597 272 Z"/>
+
+    <path d="M297 271 L251 296 L174 342 L180 373 L187 394 L189 396 L205 400 L208 399 L297 310 Z"/>
+
+    <path d="M594 224 L594 250 L715 320 L719 320 L720 284 L718 263 L715 256 Z"/>
+
+    <path d="M297 225 L293 224 L174 256 L172 261 L170 280 L171 321 L195 309 L297 249 Z"/>
+
+    <path d="M513 202 L518 207 L524 209 L539 219 L570 218 L568 216 L563 216 Z"/>
+
+    <path d="M377 202 L318 218 L349 219 L373 206 Z"/>
+
+    <path d="M518 184 L588 204 L649 219 L659 223 L664 223 L708 236 L713 236 L707 212 L696 184 Z"/>
+
+    <path d="M178 236 L190 234 L204 229 L287 208 L290 206 L313 201 L315 199 L335 195 L372 184 L195 184 L188 198 L181 218 Z"/>
+
+    <path d="M204 164 L373 165 L233 127 L229 127 L226 130 Z"/>
+
+    <path d="M685 162 L662 128 L658 126 L566 152 L542 157 L537 160 L524 162 L518 165 L684 165 Z"/>
+
+    <path d="M646 110 L620 85 L617 85 L513 146 L537 141 L539 139 L559 135 L640 112 L645 112 Z"/>
+
+    <path d="M244 109 L249 113 L324 133 L329 133 L342 138 L377 147 L370 141 L273 85 L270 85 Z"/>
+
+    <path d="M602 72 L588 62 L576 56 L504 129 L588 82 Z"/>
+
+    <path d="M287 72 L365 118 L368 118 L383 129 L386 129 L314 56 Z"/>
+
+    <path d="M556 45 L543 40 L539 40 L537 38 L533 39 L492 110 L490 116 L558 49 Z"/>
+
+    <path d="M333 46 L332 49 L398 115 L400 115 L358 41 L353 38 Z"/>
+
+    <path d="M516 32 L504 28 L493 28 L478 89 L474 99 L474 104 L479 98 Z"/>
+
+    <path d="M374 32 L413 102 L416 104 L416 99 L404 59 L397 29 L394 27 Z"/>
+
+    <path d="M475 24 L454 24 L454 102 L457 96 L462 73 L466 63 L468 51 L476 25 Z"/>
+
+    <path d="M415 24 L415 29 L426 71 L431 83 L434 100 L436 102 L436 24 Z"/>
+
+  </g>
+
+  <!-- OPEN BIBLE -->
+
+  <g fill="url(#bookBlue)">
+
+    <path d="M26 567 L79 559 L131 555 L200 555 L246 559 L296 567 L344 579 L393 596 L440 618 L443 618 L484 599 L537 580 L586 567 L637 558 L690 553 L761 553 L808 557 L857 564 L798 549 L742 540 L704 537 L642 537 L591 542 L540 552 L483 569 L441 586 L399 568 L369 558 L326 547 L265 538 L207 536 L157 539 L108 546 L50 559 Z"/>
+
+    <path d="M87 459 L115 481 L159 525 L183 523 L251 523 L305 529 L349 538 L377 546 L409 557 L441 571 L470 559 L516 544 L552 535 L591 528 L639 523 L708 523 L723 525 L763 485 L796 459 L735 458 L690 462 L631 473 L596 483 L563 495 L518 516 L476 541 L442 566 L399 536 L361 514 L322 496 L277 480 L239 470 L184 461 L147 458 Z"/>
+
+    <path d="M175 406 L210 447 L285 468 L312 477 L343 490 L393 516 L442 549 L453 540 L490 516 L540 490 L571 477 L601 467 L672 447 L708 405 L673 413 L635 425 L594 441 L559 458 L502 493 L471 517 L442 544 L440 544 L425 529 L391 501 L361 480 L329 461 L295 444 L256 428 L206 412 L177 405 Z"/>
+
+  </g>
+
+  <!-- CENTRAL CROSS -->
+
+  <path
+
+    d="M412 127
+
+       H478
+
+       V230
+
+       H581
+
+       V297
+
+       H478
+
+       V503
+
+       H412
+
+       V297
+
+       H309
+
+       V230
+
+       H412
+
+       Z"
+
+    fill="url(#crossBlue)"/>
+
+</svg>
