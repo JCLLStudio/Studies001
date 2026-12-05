@@ -1,0 +1,42 @@
+name: Restore project source files
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'project-payload.zip'
+      - '.github/workflows/restore-project.yml'
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Extract project files
+        run: |
+          python - <<'PY'
+          import zipfile, pathlib, shutil
+          archive = pathlib.Path("project-payload.zip")
+          with zipfile.ZipFile(archive) as z:
+              for item in z.infolist():
+                  parts = pathlib.PurePosixPath(item.filename).parts
+                  if not parts or parts[0] != "salvation-study-pwa" or len(parts) < 2:
+                      continue
+                  relative = pathlib.Path(*parts[1:])
+                  if not str(relative) or item.is_dir():
+                      continue
+                  target = pathlib.Path(".") / relative
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  with z.open(item) as src, target.open("wb") as dst:
+                      shutil.copyfileobj(src, dst)
+          archive.unlink()
+          PY
+      - name: Commit restored source
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Restore complete Saved by Grace PWA source" || echo "No changes to commit"
+          git push
