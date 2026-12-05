@@ -1,8 +1,8 @@
 /* Basic offline cache. Update CACHE_VERSION when you change app files. */
-const CACHE_VERSION = 'saved-by-grace-v1';
+const CACHE_VERSION = 'saved-by-grace-v2';
 const APP_FILES = [
   './', './index.html', './manifest.webmanifest',
-  './css/styles.css', './js/content.js', './js/app.js', './assets/icon.svg'
+  './css/styles.css', './js/content.js', './js/app.js', './assets/icon.svg', './assets/logo.svg'
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_VERSION).then(cache => cache.addAll(APP_FILES)));
