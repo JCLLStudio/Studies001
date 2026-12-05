@@ -27,7 +27,17 @@
       node.innerHTML = '<h2>' + section.title + '</h2>' + section.body + (topic.source ? '<div class="source-attribution"><strong>Source:</strong> ' + topic.source.publisher + ' — <a href="' + topic.source.url + '" target="_blank" rel="noopener noreferrer">' + topic.source.title + '</a>. Study notes summarize the source; this is not a verbatim reproduction.</div>' : '');
       article.appendChild(node);
     });
-    if (topic.source) {\n      const source = document.createElement('a');\n      source.className = 'topic-source-link';\n      source.href = topic.source.url;\n      source.target = '_blank';\n      source.rel = 'noopener noreferrer';\n      source.textContent = 'Original source: GotQuestions.org ↗';\n      source.setAttribute('aria-label', 'Open original GotQuestions.org article: ' + topic.title);\n      group.appendChild(source);\n    }\n    group.appendChild(sectionNav);
+    if (topic.source) {
+      const source = document.createElement('a');
+      source.className = 'topic-source-link';
+      source.href = topic.source.url;
+      source.target = '_blank';
+      source.rel = 'noopener noreferrer';
+      source.textContent = 'Original source: GotQuestions.org ↗';
+      source.setAttribute('aria-label', 'Open original GotQuestions.org article: ' + topic.title);
+      group.appendChild(source);
+    }
+    group.appendChild(sectionNav);
     nav.appendChild(group);
   });
 
