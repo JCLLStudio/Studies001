@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173f32">
+  <meta name="description" content="A Scripture-centered study of eternal security, faith, works, and Christian living.">
+  <title>Saved by Grace — Bible Study</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <a class="brand" href="#home"><span class="brand-mark">✝</span><span><strong>Saved by Grace</strong><small>Biblical Salvation & Christian Living</small></span></a>
+    <button class="install-btn" id="installBtn" hidden>Install app</button>
+  </header>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-heading">STUDY GUIDE</div>
+      <nav id="navigation" aria-label="Study sections"></nav>
+      <div class="sidebar-note">
+        <strong>Study principle</strong>
+        <p>Let Scripture interpret Scripture. Distinguish the basis of salvation from the fruit of salvation.</p>
+      </div>
+    </aside>
+
+    <main id="mainContent" tabindex="-1">
+      <section class="hero" id="home">
+        <div class="eyebrow">A BIBLICAL THEOLOGICAL STUDY</div>
+        <h1>Once Saved, Always Saved<br><em>vs.</em> Faith Plus Works</h1>
+        <p class="hero-lead">An examination of Biblical Salvation and Christian Living</p>
+        <div class="hero-quote">“Saved by Grace. Living by Faith. Walking in Obedience.”</div>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#foundation">Begin studying <span>→</span></a>
+          <button class="secondary-btn" id="printBtn">Print / Save PDF</button>
+        </div>
+      </section>
+
+      <div class="content-wrap">
+        <div class="reading-meta"><span id="readingProgress">0% completed</span><span>Scripture-centered study</span></div>
+        <div class="progress-track"><div id="progressBar"></div></div>
+        <article id="studyContent"></article>
+        <section class="reflection-panel" id="response">
+          <div class="eyebrow">PERSONAL REFLECTION</div>
+          <h2>Where shall we go deeper?</h2>
+          <p>Choose a follow-up study and its intended application. Your selection is kept on this device.</p>
+          <label for="topicSelect">Next theological investigation</label>
+          <select id="topicSelect">
+            <option value="A">A. 20-point exegesis of Ephesians 2:8–10</option>
+            <option value="B">B. 20-point exegesis of James 2:14–26</option>
+            <option value="C">C. Deep examination of Hebrews 6:4–6</option>
+            <option value="D">D. John 10:27–29 versus Hebrews 6:4–6</option>
+            <option value="E">E. Complete biblical debate: OSAS vs Conditional Security</option>
+            <option value="F">F. Can a genuinely saved Christian lose salvation?</option>
+          </select>
+          <label for="audienceSelect">Intended application</label>
+          <select id="audienceSelect">
+            <option>Personal theological study</option>
+            <option selected>Bible study / discipleship</option>
+            <option>Evangelism training</option>
+            <option>Teaching / preaching</option>
+          </select>
+          <button class="primary-btn" id="continueBtn">Prepare my next study →</button>
+          <div class="prompt-output" id="promptOutput" hidden>
+            <label for="generatedPrompt">Copy this prompt into ChatGPT</label>
+            <textarea id="generatedPrompt" rows="5" readonly></textarea>
+            <button class="secondary-btn" id="copyPromptBtn">Copy prompt</button>
+          </div>
+        </section>
+        <footer>
+          <p><strong>Remember:</strong> ChatGPT is a study aid, not the authority over Scripture. Read the passages in context, pray for wisdom, and test every conclusion against the whole counsel of God.</p>
+          <span>Saved by Grace • Modular PWA Study Edition</span>
+        </footer>
+      </div>
+    </main>
+  </div>
+  <script src="js/content.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
